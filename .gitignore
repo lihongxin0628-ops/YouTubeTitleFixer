@@ -1,0 +1,17 @@
+/.tools/
+/build/
+/dist/
+/Data/
+**/Data/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.exe
+*.dll
+*.lnk
+*.zip
+.env
+.env.*
+/.vscode/
+/.idea/

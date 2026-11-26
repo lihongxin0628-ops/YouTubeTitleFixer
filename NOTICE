@@ -1,0 +1,18 @@
+YouTubeTitleFixer 3.0.0
+Copyright (C) 2026 YouTubeTitleFixer contributors
+SPDX-License-Identifier: GPL-2.0-only
+
+The application source in this repository is licensed under GNU GPL version 2.
+See LICENSE for the full license text.
+
+The Windows executable embeds the unmodified AutoHotkey v2.0.32 runtime.
+AutoHotkey is distributed under GPL version 2 and contains third-party components
+with their own notices. Corresponding runtime sources and license notices are
+included in each binary release ZIP under Licenses.
+
+Runtime: https://github.com/AutoHotkey/AutoHotkey/tree/v2.0.32
+Compiler: https://github.com/AutoHotkey/Ahk2Exe
+The compiler is a build dependency and is not distributed in the release ZIP.
+
+No company video, account information, title library, private machine path,
+or operational deployment history is included in this repository or release.

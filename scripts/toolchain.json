@@ -1,0 +1,20 @@
+{
+  "runtime": {
+    "version": "2.0.32",
+    "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.32/AutoHotkey_2.0.32.zip",
+    "filename": "AutoHotkey_2.0.32.zip",
+    "sha256": "384a4c125e8d7b5b77ddbd5a593ec761d3e9e96e97a95931cf56e9a077fda114"
+  },
+  "compiler": {
+    "version": "1.1.37.02a2",
+    "url": "https://github.com/AutoHotkey/Ahk2Exe/releases/download/Ahk2Exe1.1.37.02a2/Ahk2Exe1.1.37.02a2.zip",
+    "filename": "Ahk2Exe1.1.37.02a2.zip",
+    "sha256": "c29b8c3a5124850d79fc9e66e2ca79677c377d7f31631ad3022ba159c5d9e3be"
+  },
+  "runtime_source": {
+    "version": "2.0.32",
+    "url": "https://github.com/AutoHotkey/AutoHotkey/archive/refs/tags/v2.0.32.zip",
+    "filename": "AutoHotkey-2.0.32-source.zip",
+    "sha256": "126376461318f36419a37240ad446e83899200dbf1267d05a1dfcf93f34e4497"
+  }
+}
